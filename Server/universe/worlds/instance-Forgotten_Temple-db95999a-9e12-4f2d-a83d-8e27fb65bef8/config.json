@@ -1,0 +1,100 @@
+{
+  "Version": 4,
+  "UUID": {
+    "$binary": "25WZmp4STy2oPY4n+2W++A==",
+    "$type": "04"
+  },
+  "DisplayName": "Forgotten Temple",
+  "Seed": 1618917989368,
+  "SpawnProvider": {
+    "Id": "Global",
+    "SpawnPoint": {
+      "X": 5095.0,
+      "Y": 169.0,
+      "Z": 4983.5,
+      "Pitch": 0.0,
+      "Yaw": 90.0,
+      "Roll": 0.0
+    }
+  },
+  "WorldGen": {
+    "Type": "Hytale",
+    "Name": "Instance_Forgotten_Temple"
+  },
+  "WorldMap": {
+    "Type": "WorldGen"
+  },
+  "ChunkStorage": {
+    "Type": "Hytale"
+  },
+  "ChunkConfig": {},
+  "IsTicking": false,
+  "IsBlockTicking": true,
+  "IsPvpEnabled": false,
+  "IsFallDamageEnabled": true,
+  "IsGameTimePaused": true,
+  "GameTime": "0001-01-01T08:00:00.090953998Z",
+  "ClientEffects": {
+    "SunHeightPercent": 33.0,
+    "SunAngleDegrees": 130.0,
+    "BloomIntensity": 0.30000001192092896,
+    "BloomPower": 8.0,
+    "SunIntensity": 0.25,
+    "SunshaftIntensity": 0.30000001192092896,
+    "SunshaftScaleFactor": 4.0
+  },
+  "RequiredPlugins": {},
+  "GameMode": "Adventure",
+  "IsSpawningNPC": true,
+  "IsSpawnMarkersEnabled": true,
+  "IsAllNPCFrozen": false,
+  "GameplayConfig": "ForgottenTemple",
+  "IsCompassUpdating": true,
+  "IsSavingPlayers": true,
+  "IsSavingChunks": true,
+  "SaveNewChunks": true,
+  "IsUnloadingChunks": true,
+  "IsObjectiveMarkersEnabled": false,
+  "DeleteOnUniverseStart": false,
+  "DeleteOnRemove": true,
+  "ResourceStorage": {
+    "Type": "Hytale"
+  },
+  "Plugin": {
+    "Instance": {
+      "RemovalConditions": [
+        {
+          "Type": "WorldEmpty",
+          "TimeoutSeconds": 20.0
+        }
+      ],
+      "ReturnPoint": {
+        "World": {
+          "$binary": "q1BR42BFREeHzDt4R8tqgQ==",
+          "$type": "04"
+        },
+        "ReturnPoint": {
+          "X": -351.7210998535156,
+          "Y": 108.4500961303711,
+          "Z": 43.45240783691406,
+          "Pitch": 0.0,
+          "Yaw": 0.0,
+          "Roll": 0.0
+        },
+        "ReturnOnReconnect": false
+      },
+      "PreventReconnection": false,
+      "Discovery": {
+        "TitleKey": "server.instances.forgotten_temple.title",
+        "SubtitleKey": "server.instances.forgotten_temple.subtitle",
+        "Display": true,
+        "AlwaysDisplay": true,
+        "Icon": "Forgotten_Temple.png",
+        "Major": true,
+        "Duration": 4.0,
+        "FadeInDuration": 1.5,
+        "FadeOutDuration": 1.5
+      }
+    }
+  }
+}

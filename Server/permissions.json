@@ -1,0 +1,20 @@
+{
+  "users": {
+    "058cb9c4-96d5-4392-a535-19073dd53c3a": {
+      "groups": [
+        "Adventure"
+      ]
+    },
+    "ec59101b-f2a1-409f-8579-5944fe6fa1cd": {
+      "groups": [
+        "Adventure"
+      ]
+    }
+  },
+  "groups": {
+    "Default": [],
+    "OP": [
+      "*"
+    ]
+  }
+}

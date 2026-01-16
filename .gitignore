@@ -1,0 +1,18 @@
+# サーバーバイナリ・実行物
+*.jar
+*.aot
+Assets.zip
+hytale-downloader*
+*.zip
+
+# 認証情報
+.hytale-downloader-credentials.json
+
+# ログ・キャッシュ
+logs/
+*.log
+cache/
+tmp/
+
+# OS
+.DS_Store
